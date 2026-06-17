@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarteraMineraSistema.App", "CarteraMineraSistema.App\CarteraMineraSistema.App.csproj", "{A0CE1D15-74C8-4738-9428-68EF16EF5727}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CarteraMineraSistema.Tests", "CarteraMineraSistema.Tests\CarteraMineraSistema.Tests.csproj", "{C963AAF8-0A17-458E-82B0-B96CC9287973}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0CE1D15-74C8-4738-9428-68EF16EF5727}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0CE1D15-74C8-4738-9428-68EF16EF5727}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0CE1D15-74C8-4738-9428-68EF16EF5727}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0CE1D15-74C8-4738-9428-68EF16EF5727}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C963AAF8-0A17-458E-82B0-B96CC9287973}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C963AAF8-0A17-458E-82B0-B96CC9287973}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C963AAF8-0A17-458E-82B0-B96CC9287973}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C963AAF8-0A17-458E-82B0-B96CC9287973}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
